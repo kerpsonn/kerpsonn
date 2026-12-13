@@ -5,7 +5,7 @@
   <a href="mailto:official.kerpson@gmail.com"><img src="https://img.shields.io/badge/official.kerpson@gmail.com-1a1b27?style=flat-square&logo=gmail&logoColor=7aa2f7" /></a>
 </p>
 
-### ☕ `kerpson.java`
+### ☕ `Kerpson.java`
 
 ```java
 public class Kerpson extends Developer {
@@ -51,7 +51,7 @@ public class Kerpson extends Developer {
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kerpsonn&theme=tokyo-night&hide_border=true&area=true" width="95%" />
+  <img src="https://streak-stats.demolab.com?user=kerpsonn&theme=tokyonight&hide_border=true" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:1a1b27&height=100&section=footer" width="100%" />
